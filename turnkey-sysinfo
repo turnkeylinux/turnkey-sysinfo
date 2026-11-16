@@ -103,7 +103,7 @@ def main() -> None:
         except FileNotFoundError:
             tklbam_status = "TKLBAM not installed."
         print()
-        print(tklbam_status)
+        print(tklbam_status.rstrip())
 
 
 if __name__ == "__main__":
