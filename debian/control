@@ -6,6 +6,7 @@ Build-Depends:
  debhelper (>= 10),
  python3-all (>= 3.11~),
  pybuild-plugin-pyproject,
+ python3-setuptools (>= 61.2),
  dh-python,
 Standards-Version: 4.0.0
 X-Python-Version: >= 3.11
